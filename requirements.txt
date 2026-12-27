@@ -1,0 +1,6 @@
+numpy
+pandas
+huggingface_hub
+torch
+scikit-learn
+sentence-transformers
